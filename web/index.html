@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>d4tLoadingScreen</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="loader">
+    <div class="background"></div>
+    <div class="overlay"></div>
+
+    <section class="center">
+        <div class="logo">d4tFramework</div>
+        <p class="description">
+            A modern modular FiveM framework focused on performance, clean architecture, secure server-side logic and scalable roleplay systems.
+        </p>
+
+        <div class="progress-wrap">
+            <div class="progress">
+                <div id="progressBar"></div>
+            </div>
+            <div class="progress-info">
+                <span id="statusText">Loading framework...</span>
+                <strong id="progressPercent">0%</strong>
+            </div>
+        </div>
+    </section>
+
+    <section class="protip">
+        <span>PRO TIP</span>
+        <p id="tipText">Respect roleplay rules and keep every scene immersive.</p>
+    </section>
+
+    <script src="app.js"></script>
+</main>
+</body>
+</html>
